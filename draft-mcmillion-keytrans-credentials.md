@@ -8,8 +8,8 @@ number:
 date:
 consensus: true
 v: 3
-area: AREA
-workgroup: WG Working Group
+area: "Security"
+workgroup: "Key Transparency"
 keyword:
  - key transparency
 venue:
@@ -18,7 +18,7 @@ venue:
   mail: "keytrans@ietf.org"
   arch: "https://mailarchive.ietf.org/arch/browse/keytrans/"
   github: "Bren2010/draft-credentials"
-  latest: "https://bren2010.github.io/draft-credentials/draft-mcmillion-keytrans-credentials.html"
+  latest: "https://Bren2010.github.io/draft-credentials/draft-mcmillion-keytrans-credentials.html"
 
 author:
  -
